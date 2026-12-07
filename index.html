@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Five frames from a slower kind of road trip, where the coastline meets the last light."
+    />
+    <title>Low Tide — A Coastal Photo Essay</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="#" aria-label="Low Tide journal home">
+          <span class="wordmark-icon" aria-hidden="true">~</span>
+          <span>LOW TIDE</span>
+        </a>
+        <span class="issue-label">A PHOTO ESSAY <span>·</span> ISSUE NO. 01</span>
+        <a class="header-link" href="#story">THE OPEN COAST <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <div class="intro-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> A JOURNEY IN FIVE FRAMES</p>
+            <h1 id="page-title">A little further<br />from <em>everything.</em></h1>
+            <p class="intro-description">
+              One long way around the coastline, chasing the kind of light that
+              makes you forget to check the time.
+            </p>
+          </div>
+          <div class="intro-note" aria-label="Trip details">
+            <span class="note-label">THE SLOW ROUTE</span>
+            <span class="note-place">Pacific coast<br />to the open road</span>
+            <span class="note-coordinates">36° 36' N &nbsp; 121° 54' W</span>
+          </div>
+        </section>
+
+        <section class="story" id="story" aria-label="Coastal photo essay">
+          <div class="story-copy">
+            <div class="story-topline">
+              <span class="story-label">FIELD NOTES</span>
+              <span class="story-edition">01 <span>/</span> 05</span>
+            </div>
+
+            <div class="story-caption" aria-live="polite" aria-atomic="true">
+              <p class="caption-kicker" id="slide-kicker">BEFORE THE WORLD WAKES</p>
+              <h2 id="slide-title">Where the day begins</h2>
+              <p class="caption-description" id="slide-description">
+                The first light lands softly. For a little while, the whole shore
+                belongs to the tide.
+              </p>
+            </div>
+
+            <div class="story-bottom">
+              <span class="story-location"><span aria-hidden="true">⌖</span> ALONG THE PACIFIC</span>
+              <span class="story-date">A DAY, UNHURRIED</span>
+            </div>
+          </div>
+
+          <div class="gallery">
+            <div
+              class="gallery-viewport"
+              id="gallery"
+              role="region"
+              aria-roledescription="carousel"
+              aria-label="A coastal photo essay"
+              tabindex="0"
+            >
+              <div class="gallery-track" id="gallery-track">
+                <figure class="gallery-slide">
+                  <img
+                    src="images/first-light.jpg"
+                    alt="Soft morning light over the ocean as waves break along the shore"
+                  />
+                </figure>
+              </div>
+              <div class="image-label" aria-hidden="true">
+                <span>NOTES FROM THE EDGE</span>
+                <span class="image-label-mark">✳</span>
+              </div>
+              <span class="visually-hidden" id="slide-status" aria-live="polite"></span>
+            </div>
+
+            <div class="gallery-controls">
+              <div class="slide-picker" id="slide-picker" aria-label="Choose a slide"></div>
+              <div class="control-group">
+                <span class="slide-count"><span id="current-slide">01</span> <span>/</span> 05</span>
+                <button class="arrow-button" id="previous" type="button" aria-label="Previous image">
+                  <span aria-hidden="true">←</span>
+                </button>
+                <button class="arrow-button arrow-button-next" id="next" type="button" aria-label="Next image">
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>TAKE THE LONG WAY HOME.</span>
+        <span>IMAGES ARE PART OF THE JOURNEY <span aria-hidden="true">✳</span></span>
+        <span>LOW TIDE JOURNAL &nbsp; © 2026</span>
+      </footer>
+    </div>
+  </body>
+</html>
