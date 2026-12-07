@@ -48,7 +48,7 @@ const title = document.querySelector("#slide-title");
 const kicker = document.querySelector("#slide-kicker");
 const description = document.querySelector("#slide-description");
 const currentSlide = document.querySelector("#current-slide");
-const status = document.querySelector("#slide-status");
+const storyCurrent = document.querySelector("#story-current");
 let activeIndex = 0;
 
 track.replaceChildren(
@@ -66,6 +66,7 @@ track.replaceChildren(
     return figure;
   }),
 );
+const slideElements = Array.from(track.children);
 
 const buttons = slides.map((slide, index) => {
   const button = document.createElement("button");
@@ -86,11 +87,15 @@ function showSlide(index) {
   kicker.textContent = slide.kicker;
   title.textContent = slide.title;
   description.textContent = slide.description;
-  currentSlide.textContent = String(activeIndex + 1).padStart(2, "0");
-  status.textContent = `Image ${activeIndex + 1} of ${slides.length}: ${slide.title}`;
+  const formattedIndex = String(activeIndex + 1).padStart(2, "0");
+  currentSlide.textContent = formattedIndex;
+  storyCurrent.textContent = formattedIndex;
 
   buttons.forEach((button, buttonIndex) => {
     button.setAttribute("aria-pressed", String(buttonIndex === activeIndex));
+  });
+  slideElements.forEach((element, elementIndex) => {
+    element.setAttribute("aria-hidden", String(elementIndex !== activeIndex));
   });
 }
 

@@ -222,6 +222,10 @@ h1 em {
   color: var(--ink);
 }
 
+.story-edition #story-current {
+  color: var(--ink);
+}
+
 .story-caption {
   padding: 36px 0;
 }
